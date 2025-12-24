@@ -1,0 +1,214 @@
+/* Wrapper */
+.design-crud-form-wrapper {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header + link */
+.design-crud-form-wrapper h1 {
+    display: inline-block;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.design-crud-form-wrapper a {
+    float: right;
+    text-decoration: none;
+    background: #0073aa;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.design-crud-form-wrapper a:hover {
+    background: #005177;
+}
+
+/* Form fields */
+.dc-field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dc-field label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.dc-field input,
+.dc-field textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.dc-field input:focus,
+.dc-field textarea:focus {
+    border-color: #0073aa;
+    outline: none;
+}
+
+/* Button */
+.dc-field button {
+    background: #0073aa;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dc-field button:hover {
+    background: #005177;
+}
+
+
+
+
+
+
+/*list table*/
+
+/* Wrapper Card */
+.design-crud-form-wrapper {
+    max-width: 1160px;
+   
+    background: #ffffff;
+    padding: 30px 32px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading with Add button */
+.design-crud-form-wrapper h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.design-crud-form-wrapper h1 a {
+    text-decoration: none;
+    background: #4f46e5;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.design-crud-form-wrapper h1 a:hover {
+    background: #4338ca;
+}
+
+/* Table */
+.design-crud-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+/* Table Header */
+.design-crud-table th {
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 14px 12px;
+    text-align: left;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Table cells */
+.design-crud-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #374151;
+    vertical-align: middle;
+}
+
+/* Alternate row background */
+.design-crud-table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* Row hover */
+.design-crud-table tbody tr:hover {
+    background: #f3f4f6;
+}
+
+/* Action links */
+.dc-edit,
+.dc-delete {
+    font-weight: 600;
+    
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+/* Edit button */
+.dc-edit {
+    color: #ffffff;
+    background: #10b981;
+    margin-left: 20px;
+}
+
+
+
+/* Delete button */
+.dc-delete {
+    color: #ffffff;
+    background: #281b6e;
+}
+
+
+
+/* Responsive Table */
+@media screen and (max-width: 768px) {
+    .design-crud-table, .design-crud-table thead, .design-crud-table tbody, 
+    .design-crud-table th, .design-crud-table td, .design-crud-table tr { 
+        display: block; 
+    }
+
+    .design-crud-table tr { 
+        margin-bottom: 16px; 
+        border-bottom: 2px solid #e5e7eb;
+    }
+
+    .design-crud-table td {
+        padding-left: 50%;
+        position: relative;
+        text-align: left;
+    }
+
+    .design-crud-table td::before {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        width: 45%;
+        white-space: nowrap;
+        font-weight: 600;
+        content: attr(data-label);
+        color: #374151;
+    }
+}
+
